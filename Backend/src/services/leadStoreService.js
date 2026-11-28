@@ -30,8 +30,7 @@ function isPlaceholderOrEmptyMongoUri(uri) {
   if (!trimmed) return true;
   if (
     trimmed.includes('your_mongodb_uri_here') ||
-    trimmed.includes('<username>') ||
-    trimmed.includes('<password>')
+    /<[^>]+>/.test(trimmed)
   ) {
     return true;
   }

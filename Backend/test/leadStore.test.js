@@ -34,6 +34,12 @@ test('Storage status uses local_json_fallback when MONGODB_URI is unset or a pla
   assert.equal(placeholderStatus.mongoConfigured, false);
   assert.equal(placeholderStatus.activeStorage, 'local_json_fallback');
 
+  const atlasTemplateStatus = getStorageStatus({
+    MONGODB_URI: 'mongodb+srv://<db_username>:<db_password>@cluster0.zhzyh1z.mongodb.net/'
+  });
+  assert.equal(atlasTemplateStatus.mongoConfigured, false);
+  assert.equal(atlasTemplateStatus.activeStorage, 'local_json_fallback');
+
   const configuredStatus = getStorageStatus({
     MONGODB_URI: 'mongodb://127.0.0.1:27017/nexus_ai'
   });
