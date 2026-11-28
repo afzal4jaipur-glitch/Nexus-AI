@@ -1,0 +1,19 @@
+{
+  "name": "nexus-ai-backend",
+  "version": "0.1.0",
+  "description": "Nexus AI Stage 2-3 Backend: One-Company Research API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@langchain/langgraph": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^7.7.0"
+  }
+}

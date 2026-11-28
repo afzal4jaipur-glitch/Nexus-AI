@@ -1,0 +1,17 @@
+# Netlify Deployment Configuration for Nexus AI Frontend
+# Uses the repository root as Base directory, builds Frontend via root script,
+# and publishes Frontend/dist with an SPA fallback route.
+
+[build]
+  base = "."
+  command = "npm --prefix Frontend install && npm run build:frontend"
+  publish = "Frontend/dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Single-Page Application (SPA) fallback route for React client routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

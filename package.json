@@ -1,0 +1,14 @@
+{
+  "name": "nexus-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nexus AI — Stage 0 to Stage 3: One-Company Research & Intelligence Platform",
+  "scripts": {
+    "install:all": "npm --prefix Backend install && npm --prefix Frontend install",
+    "dev:backend": "npm --prefix Backend run dev",
+    "start:backend": "npm --prefix Backend start",
+    "dev:frontend": "npm --prefix Frontend run dev",
+    "build:frontend": "node -e \"const fs=require('fs'),cp=require('child_process');if(!fs.existsSync('Frontend/node_modules'))cp.execSync('npm --prefix Frontend install',{stdio:'inherit'})\" && npm --prefix Frontend run build",
+    "test": "npm --prefix Backend test"
+  }
+}

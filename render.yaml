@@ -1,0 +1,24 @@
+# Render Blueprint Configuration for Nexus AI Backend Web Service
+services:
+  - type: web
+    name: nexus-ai-backend
+    runtime: node
+    rootDir: Backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB_NAME
+        value: nexus_ai
+      - key: FRONTEND_ORIGIN
+        sync: false
