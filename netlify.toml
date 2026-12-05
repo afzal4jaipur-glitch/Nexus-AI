@@ -9,6 +9,7 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  VITE_API_BASE_URL = "https://nexus-ai-backend-oqvd.onrender.com"
 
 # Single-Page Application (SPA) fallback route for React client routing
 [[redirects]]

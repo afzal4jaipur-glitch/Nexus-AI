@@ -3,6 +3,7 @@ services:
   - type: web
     name: nexus-ai-backend
     runtime: node
+    plan: free
     rootDir: Backend
     buildCommand: npm install
     startCommand: npm start
