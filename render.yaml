@@ -21,4 +21,4 @@ services:
       - key: MONGODB_DB_NAME
         value: nexus_ai
       - key: FRONTEND_ORIGIN
-        sync: false
+        value: https://nexusafai.netlify.app
